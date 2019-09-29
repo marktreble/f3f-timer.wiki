@@ -10,13 +10,20 @@ Run the app and access the Menu (On some devices, in the top righthand corner ar
 
 **New Pilot:** Tap this and a dialog box appears. Enter the individual details. 
 Note: Only a name is mandatory and, if possible, it is nice to get the pilot’s nationality correct. Frequency is only useful if the pilot’s transmitter is on 35 or 72mhz. 
+
 **NAC No.**  is the national body – e.g. the BMFA. It’s the GBR+BMFA number which is different to the FAI number.
+
 **FAI No.** 
 When finished tap Save at the bottom of the dialog box.
+
 **Import pilots:** 
+
 **Export Pilots:** 
+
 **Race Manager and Results Manager:** Tap either of these and go to the appropriate app. 
+
 **Help:** Links to this document.
+
 **About:** Gives software version details.
 
 ## Race Manager
@@ -25,7 +32,9 @@ Access the main menu which contains the following:-
 
 **New Race:** A sub menu will appear 
 Enter the new **Race Name** (e.g. World Champs 2019), 
+
 **Rounds per Flight:** – normally this value will be 1 however, in certain circumstances it may be necessary to fly more than one round per flight.
+
 **Flying Order Offset:** This field is optional and is normally left blank, however it is a different thing to the Start Number. The flying order offset moves the start pilot on by X number of pilots each round. It can be combined with the Start Number. 
 e.g.
 Flying Order Offset 5, Start Number 16:
@@ -36,6 +45,7 @@ R3 Pilot 26 starts etc...
 Then tap Next button. You will be presented with the pilot’s selection dialog box.
 Tap on the pilot’s name in any order that you wish. 
 When all the pilots have been entered tap the Next button. The next screen will allow you to Add a Pilot, Random Shuffle, Rotate Shuffle and Manual Shuffle the flying order. When you are finished tap the Save button. The list of races in the device is now shown, tap on the appropriate race. 
+
 **Team Names:** Should this be a feature of the race then the Team name can be entered now or at any time in the future. The screen should show the pilot’s names, do a long press on the chosen name and a sub menu will appear. 
 Tap “Edit Pilot details”. A dialog box will appear with all the pilot details, scroll down to the bottom where there is a box for the Team Name. When complete tap the Save button. Should the team Name have already been entered for another pilot the after the first few letters have been entered the name will appear. Tap on it. (this will save further typing and ensure that the name is correctly entered.) To finish tap the Save button.
 
@@ -43,10 +53,15 @@ Tap “Edit Pilot details”. A dialog box will appear with all the pilot detail
 Most of the Android devices and Timer systems are connected via a USB IOIO and USB cable. The default settings will usually work for most devices. However, it is also possible to connect the two units via Bluetooth, full details are available on the website shown at the top of page one.
 Then return to the main screen. 
 Should you wish to familiarise yourself with the software without the Timer box and all the associated wires then tap Input Source and then tap Demo Mode. 
+
 **Import Race:** 
+
 **Export Race:** 
+
 **Pilot Manager and Results Manager:** Tap either of these and go to the appropriate app. 
+
 **Help:** Links to this document.
+
 **About:** Gives software version details.
 
 ## Running a Race
@@ -71,11 +86,17 @@ Note: All 3 buttons can be Tapped but only ‘Finish Round’ can be remote clic
 
 ## Results Manager
 From the list on screen tap the appropriate race. This is followed by a further menu: 
+
 **‘Round in Progress’** 
+
 **‘Completed Rounds’** Tap this and a list of rounds is shown, tap a specific round and the times and points are displayed.
+
 **‘Leader Board’** displays the current positions, basically “who’s winning!”
+
 **‘Team Results’** shows the team positions together with the pilots in a team.
 (Note: Sometimes due to initial inaccurate input of team names in a pilot’s details the team result maybe incorrect. Go back to Race Manager. Back to the race concerned, a long press on the affected pilot’s name and tidy-up the team name.) 
 Having tapped the appropriate race with the above items displayed access the menu system and a menu list is displayed including: -
+
 **‘Share’** by email will send the leader board to an email address tap the email app icon that you wish to use, enter the email addresses that are required and send. 
+
 **‘Export’** Results: this exports all the race results data. This data can be used by various bespoke spreadsheet apps. Tap email CSV file, Tap the email app, enter the recipient email address and send.
