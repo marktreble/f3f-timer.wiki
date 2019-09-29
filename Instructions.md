@@ -1,7 +1,7 @@
 # FAI F3F Timer Software for Android Devices – written by Mark Treble
 
 The F3F Timer software is in three parts, Pilot Manager, Race Manager and Results Manager. It is designed to run in conjunction with Jon Edison F3F Timer Mk3 interface unit, for example see here
-http://www.nymrsc.org.uk/Jons%20Timer%20mk3.htm 
+[http://www.nymrsc.org.uk/Jons Timer mk3.htm](http://www.nymrsc.org.uk/Jons%20Timer%20mk3.htm) 
 
 ## Pilot Manager
 This app creates a database of pilot’s names and details which will be used in Race Manager. Once entered the details will be available for all future races. 
