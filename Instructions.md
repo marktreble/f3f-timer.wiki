@@ -1,6 +1,6 @@
 # FAI F3F Timer Software for Android Devices – written by Mark Treble
 
-The F3F Timer software is in three parts, Pilot Manager, Race Manager and Results Manager. It is designed to run in conjunction with Jon Eddison F3F Timer Mk3 interface unit, for example see here
+The F3F Timer software is in three parts, Pilot Manager, Race Manager and Results Manager. It is designed to run in conjunction with Jon Edison F3F Timer Mk3 interface unit, for example see here
 http://www.nymrsc.org.uk/Jons%20Timer%20mk3.htm 
 
 ## Pilot Manager
@@ -50,7 +50,7 @@ Should you wish to familiarise yourself with the software without the Timer box 
 **About:** Gives software version details.
 
 ## Running a Race
-Note: The Jon Eddison F3F Timer unit has the facility to use a Remote Start Push Button, this makes running a race much easier and will be referred to in these instructions by the term ‘Click’ 
+Note: The Jon Edison F3F Timer unit has the facility to use a Remote Start Push Button, this makes running a race much easier and will be referred to in these instructions by the term ‘Click’ 
 
 At ‘Pilots Briefing’ the first pilot to start should be determined. The default start number is 1 however this can be changed either manually or randomly generated. With the flying order displayed access the menu. For a manual change tap ‘Change Start Number’ and enter the number. For a system generated number tap ‘Generate Start Number’. A dialog box appears with 2 buttons: ‘Generate Number’ and ‘Back’. 
 Tap ‘Generate Number’ and a Start Number is generated and displayed together with the pilot’s name and 2 buttons;- ‘Accept Number’ and ‘Back’ (number not accepted)
