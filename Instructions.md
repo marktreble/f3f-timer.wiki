@@ -1,3 +1,3 @@
 Instructions have moved here:
 
-https://www.github.com/marktreble/f3f-timer/blob/master/F3FTimerSoftware.docx
+https://www.github.com/marktreble/f3f-timer/blob/master/F3F Timer Software.docx
